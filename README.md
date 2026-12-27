@@ -1,5 +1,7 @@
 # PaLiquor — Pennsylvania Bourbon & Whiskey Finder
 
+[![The project in numbers](https://chrisdfennell.github.io/img/badges/repo/paliquor.svg)](https://github.com/chrisdfennell/paliquor)
+
 Browse Pennsylvania (Fine Wine & Good Spirits / PLCB) **bourbon & whiskey** by
 name, UPC, price, and by county/store. Built with Python + FastAPI + SQLite and
 a small vanilla-JS frontend.
